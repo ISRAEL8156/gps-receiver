@@ -34,4 +34,9 @@
 
 [כל הגרסאות](https://github.com/ISRAEL8156/gps-receiver/releases)
 
+
+<h2>כלי גישור GPS למחשב Windows</h2>
+<p><a href="https://github.com/ISRAEL8156/gps-receiver/releases/download/v1.0.0/GPS-Bridge-Windows.zip">הורדת GPS-Bridge-Windows.zip</a></p>
+<p>חלצו את שני הקבצים לאותה תיקייה והפעילו Bridge.cmd. בחרו יציאת COM, קצב שידור וכתובת IPv4 של המחשב ולחצו על הפעל. באנדרואיד בחרו TCP והזינו את הכתובת והפורט 10110. נדרשת תקשורת בין המכשירים ברשת מקומית מהימנה. במידת הצורך אפשרו את החיבור בחומת האש ברשת פרטית בלבד.</p>
+
 </div>
