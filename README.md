@@ -4,7 +4,15 @@
 
 אפליקציה חינמית וקלה לאנדרואיד לקבלת נתוני מיקום ממקלט GPS חיצוני, גם במכשירים ללא GPS מובנה וגם במכשירים שבהם מקלט חיצוני איכותי יותר עשוי לשפר את דיוק ויציבות המיקום. מתאימה לשימוש ביישומי ניווט ובאמולטורים.
 
-[![הורדת APK](https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge)](https://github.com/ISRAEL8156/gps-receiver/releases/latest/download/GpsLink.apk)
+## הורדות – גרסה 1.0.0
+
+[![הורדת האפליקציה לאנדרואיד](https://img.shields.io/badge/Android-APK-238636?style=for-the-badge)](https://github.com/ISRAEL8156/gps-receiver/releases/latest/download/GpsLink.apk)
+
+**[הורדת האפליקציה לאנדרואיד (APK)](https://github.com/ISRAEL8156/gps-receiver/releases/latest/download/GpsLink.apk)** – כ־100 ק״ב.
+
+[![הורדת כלי הגישור למחשב](https://img.shields.io/badge/Windows-GPS_Bridge_ZIP-0969da?style=for-the-badge)](https://github.com/ISRAEL8156/gps-receiver/releases/latest/download/GPS-Bridge-Windows.zip)
+
+**[הורדת כלי הגישור ל־Windows (ZIP)](https://github.com/ISRAEL8156/gps-receiver/releases/latest/download/GPS-Bridge-Windows.zip)** – נדרש רק להעברת נתוני GPS מהמחשב באמצעות TCP.
 
 ## תכונות
 
@@ -35,8 +43,14 @@
 [כל הגרסאות](https://github.com/ISRAEL8156/gps-receiver/releases)
 
 
-<h2>כלי גישור GPS למחשב Windows</h2>
-<p><a href="https://github.com/ISRAEL8156/gps-receiver/releases/download/v1.0.0/GPS-Bridge-Windows.zip">הורדת GPS-Bridge-Windows.zip</a></p>
-<p>חלצו את שני הקבצים לאותה תיקייה והפעילו Bridge.cmd. בחרו יציאת COM, קצב שידור וכתובת IPv4 של המחשב ולחצו על הפעל. באנדרואיד בחרו TCP והזינו את הכתובת והפורט 10110. נדרשת תקשורת בין המכשירים ברשת מקומית מהימנה. במידת הצורך אפשרו את החיבור בחומת האש ברשת פרטית בלבד.</p>
+<h2>הפעלת כלי הגישור למחשב (TCP)</h2>
+<ol>
+<li>חברו את מקלט ה־GPS למחשב.</li>
+<li>חלצו את קובץ ה־ZIP לתיקייה אחת והפעילו את Bridge.cmd. שני הקבצים שבתוך הארכיון חייבים להישאר יחד.</li>
+<li>לחצו על זיהוי GPS אוטומטי. במקרה הצורך ניתן לבחור יציאת COM וקצב שידור ידנית.</li>
+<li>בחרו את כתובת הרשת המתאימה, לחצו על הפעל והעתיקו את הכתובת.</li>
+<li>באפליקציית קולט GPS בחרו TCP, הזינו את הכתובת ואת הפורט 10110 ולחצו על התחבר.</li>
+</ol>
+<p>אין צורך באינטרנט להעברת נתוני GPS. באמולטור ניתן להשתמש ברשת הפנימית של המחשב, ובמכשיר נפרד נדרשת תקשורת ברשת המקומית. במידת הצורך אפשרו את החיבור בחומת האש ברשת פרטית מהימנה בלבד.</p>
 
 </div>
