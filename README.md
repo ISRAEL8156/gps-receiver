@@ -2,7 +2,7 @@
 
 # קולט GPS
 
-אפליקציה קלה לאנדרואיד לקבלת נתוני מיקום ממקלט GPS חיצוני, גם במכשירים ללא מקלט מובנה.
+אפליקציה קלה לאנדרואיד לקבלת נתוני מיקום ממקלט GPS חיצוני.
 
 [![הורדת APK](https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge)](https://github.com/ISRAEL8156/gps-receiver/releases/latest/download/GpsLink.apk)
 
